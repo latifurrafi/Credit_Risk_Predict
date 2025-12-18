@@ -1,0 +1,16 @@
+Age
+Sex
+Job
+Saving accounts
+Checking account
+Credit amount
+Duration
+Housing_own
+Housing_rent
+Purpose_car
+Purpose_domestic appliances
+Purpose_education
+Purpose_furniture/equipment
+Purpose_radio/TV
+Purpose_repairs
+Purpose_vacation/others
